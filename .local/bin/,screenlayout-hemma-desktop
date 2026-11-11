@@ -6,7 +6,6 @@ case $(hostname) in
 			--output HDMI-1 --mode 2560x1440 --pos 0x0 --rotate normal \
 			--output DP-1 --off \
 			--output DP-2 --off ;;
-		;;
 	T14)
 		xrandr \
 			--output eDP --primary --mode 1920x1200 --pos 320x1440 --rotate normal \
