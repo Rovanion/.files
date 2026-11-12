@@ -10,7 +10,7 @@ elif command -v nixos-rebuild; then
 elif command -v yum; then
   exec sudo yum update
 elif command -v guix; then
-  guix pull
+  guix pull --unsafe-channel-evaluation
   sudo guix system reconfigure /etc/config.scm
   exec sudo guix system delete-generations 1m 2>/dev/null
 fi
