@@ -92,7 +92,8 @@ function toggle_fullscreen(c)
 end
 
 function take_screenshot()
-  awful.spawn("scrot --select 'Bilder/Skärmbilder/%Y-%m/%Y-%m-%d %H.%M.%S.png'")
+  awful.spawn("mkdir -p Bilder/Skärmdumpar/" .. os.date("%Y-%m"))
+  awful.spawn("scrot --select 'Bilder/Skärmdumpar/%Y-%m/%Y-%m-%d %H.%M.%S.png'")
 end
 
 -- {{{ Error handling
