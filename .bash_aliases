@@ -15,6 +15,7 @@ alias l='ls -CFh'
 
 # Always show the diffs at the bottom of the commits
 alias gc="git commit -v"
+alias ga="git add --patch"
 
 alias fuck=sl
 
