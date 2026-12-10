@@ -1,4 +1,4 @@
-#!/bin/sh -ie
+#!/bin/sh -e
 
 if [ -f ${GUIX_PROFILE}/lib/libykcs11.so ]; then
 	libykcs_path=${GUIX_PROFILE}/lib/libykcs11.so
